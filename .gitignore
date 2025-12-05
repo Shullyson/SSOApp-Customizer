@@ -1,0 +1,10 @@
+node_modules/
+temp/
+dist/
+lib/
+*.sppkg
+sharepoint/solution/**/*.sppkg
+sharepoint/solution/debug/
+yo-rc.json
+coverage/
+.DS_Store
